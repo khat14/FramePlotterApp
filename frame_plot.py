@@ -1,3 +1,4 @@
+# final submission
 from PyQt5.QtWidgets import QWidget, QGridLayout
 
 from matplotlib.figure import Figure
